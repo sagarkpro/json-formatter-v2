@@ -75,7 +75,7 @@ export default function Home() {
 			const formData = new FormData();
 			formData.append("jsonFile", file);
 
-			const res = await fetch("https://api.cursedshrine.co.in/api/json-formatter/format-file", {
+			const res = await fetch("https://api.sudox1.com/api/json-formatter/format-file", {
 				method: "POST",
 				body: formData,
 			});
